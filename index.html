@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sinewave Audio Interfaces</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Helvetica Neue', sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #222;
+      background-color: #f9f9f9;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+     
+    /* Header / Hero */
+    header {
+      background: linear-gradient(90deg, #0f1c2f, #1a2a44);
+      color: #fff;
+      padding: 20px 20px 70px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      font-size: 1.25rem;
+      max-width: 600px;
+      margin: 0 auto;
+      margin-top: 20px;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      background-color: #ff6f61;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 25px;
+      font-weight: bold;
+      margin: 0 10px;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #e55b50;
+    }
+
+    /* Sections */
+    section {
+      padding: 20px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    section p {
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+      margin-bottom: 10px;
+    }
+
+    /* Products */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .product-card {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      padding: 10px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card h3 {
+      margin-bottom: 15px;
+      color: #0f1c2f;
+    }
+
+    .product-card ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 20px;
+    }
+
+    .product-card ul li {
+      margin-bottom: 10px;
+    }
+
+    /* Features / Why Choose */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 10px;
+    }
+
+    .feature {
+      background-color: #fff;
+      border-radius: 15px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    }
+
+    /* Testimonials */
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 10px;
+    }
+
+    .testimonial {
+      background-color: #fff;
+      border-left: 5px solid #ff6f61;
+      padding: 20px 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      font-style: italic;
+    }
+
+    .testimonial p {
+      margin-bottom: 10px;
+    }
+
+    .testimonial span {
+      font-weight: bold;
+      display: block;
+      text-align: right;
+      color: #0f1c2f;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #0f1c2f;
+      color: #fff;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    footer a {
+      color: #ff6f61;
+      margin: 0 10px;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #fff;
+    }
+
+    .centered-image {
+      display: block;    /* Make the image a block element */
+      margin: 0 auto;    /* Auto left/right margins center it horizontally */
+      max-width: 100%;   /* Optional: make it responsive */
+      height: auto;      /* Keep aspect ratio */
+    }
+
+    .product-image {
+      display: block;    /* Make the image a block element */
+      margin: 0 auto;    /* Auto left/right margins center it horizontally */
+      max-width: 70%;   /* Optional: make it responsive */
+      height: auto;      /* Keep aspect ratio */
+    }
+
+    @media(max-width: 768px){
+      header h1 {
+        font-size: 2.25rem;
+      }
+      header p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <a href="index.html">
+    <img src="img/sinewave_logo_3.png" alt="Sinewave Logo" class="centered-image">
+  </a>
+
+  <!-- Hero -->
+  <header>
+      <!--<h1>Sinewave</h1>-->
+    <p>Experience Sound Like Never Before. High-fidelity audio interfaces engineered for musicians, producers, and audio engineers.</p>
+    <a href="#products" class="btn">Explore Products</a>
+    <a href="#about" class="btn">Learn More</a>
+    <a href="careers.html" class="btn">Careers</a>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Sinewave</h2>
+    <p>At Sinewave, we believe in delivering uncompromising sound quality. Our interfaces are designed to capture every nuance of your performance with pristine clarity, ensuring your recordings and productions translate perfectly from studio to stage.</p>
+  </section>
+
+  <!-- Products -->
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+      <div class="product-card">
+        <h3>Sinewave Home 4 MkII</h3>
+        <img src="img/id4.jpg" alt="Sinewave Home 4" class="product-image">
+        <ul>
+          <li>1 x Audient Console Mic Preamp</li>
+          <li>1 x JFET Instrument Input</li>
+          <li>24 bit / 96 kHz</li>
+          <li>True Phantom Power over USB</li>
+          <li>Connection: USB-C</li>
+          <li>133 mm (w) x 120 mm (d) x 60 mm (h)</li>
+          <li>€ 154 incl. VAT</li>
+        </ul>
+      </div>
+      <div class="product-card">
+        <h3>Sinewave Studio 14 MkII</h3>
+        <img src="img/id14.jpg" alt="Sinewave Studio 14" class="product-image">
+        <ul>
+          <li>2 x Audient Console Mic Preamps</li>
+          <li>1 x JFET Instrument Input</li>
+          <li>24 bit / 96 kHz</li>
+          <li>True Phantom Power over USB</li>
+          <li>Connection: USB-C</li>
+          <li>173 mm (w) x 120 mm (d) x 62 mm (h)</li>
+          <li>€ 215 incl. VAT</li>
+        </ul>
+      </div>
+      <div class="product-card">
+        <h3>Sinewave Professional 44</h3>
+        <img src="img/id44.jpg" alt="Sinewave Professional 44" class="product-image">   
+        <ul>
+          <li>4 x Audient Console Mic Preamps</li>
+          <li>2 x JFET Instrument Inputs</li>
+          <li>24 bit / 96 kHz</li>
+          <li>True Phantom Power over USB</li>
+          <li>Connection: USB-C</li>
+          <li>276 mm (w) x 191 mm (d) x 69 mm (h)</li>
+          <li>€ 538 incl. VAT</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <h2>Why Choose Sinewave</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>Studio-Grade Audio</h3>
+        <p>Crystal-clear converters and preamps for accurate recording</p>
+      </div>
+      <div class="feature">
+        <h3>Intuitive Design</h3>
+        <p>Sleek, ergonomic hardware with tactile controls</p>
+      </div>
+      <div class="feature">
+        <h3>Reliable Performance</h3>
+        <p>Built to handle demanding studio and live environments</p>
+      </div>
+      <div class="feature">
+        <h3>Future-Proof Connectivity</h3>
+        <p>USB-C and MIDI options for every setup</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <h2>What Our Users Say</h2>
+    <div class="testimonials">
+      <div class="testimonial">
+        <p>"Switching to Sinewave interfaces transformed my workflow. The clarity and depth are unmatched."</p>
+        <span>- Emma R., Music Producer</span>
+      </div>
+      <div class="testimonial">
+        <p>"As a live engineer, I trust Sinewave for reliable performance and superb sound quality."</p>
+        <span>- Jake L., Touring Sound Engineer</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Sinewave Audio Technologies</p>
+    <p>
+      <a href="#">Contact Us</a> |
+      <a href="#">Privacy Policy</a> |
+      <a href="#">Terms & Conditions</a>
+    </p>
+    <p>
+      Follow Us:
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+      <a href="#">YouTube</a>
+    </p>
+  </footer>
+
+</body>
+</html>
